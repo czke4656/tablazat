@@ -1,0 +1,26 @@
+td, th { 
+border-bottom: 1px solid #666;
+
+}
+
+th {
+    background-color: #7a97b1;
+    padding: 10px;
+}
+
+td {
+    text-align: left;
+}
+
+tr:nth-child(even) {
+      background-color: #acacac;
+    }
+
+table {
+    border-collapse: collapse; 
+    margin: auto;
+}
+
+h2 {
+    text-align: center;
+}
